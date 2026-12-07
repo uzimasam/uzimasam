@@ -28,6 +28,12 @@ I bring deep PHP/Laravel experience and production Go delivery on AWS. I work ac
 
 ## Now
 
+- Most recently completed a consultancy with [DPO by Network International](https://dpogroup.com/), delivering production Go components and AWS workflow orchestration for digital merchant onboarding.
+- Previously built financial and customer-operations systems for [Africa's Pocket](https://africaspocket.com), a regulated investment platform, through [Reduzer](https://reduzer.tech).
+- Recently led backend engineering for [Vabu Group](https://vabu.app), following ecosystem engineering work on products and applications around [Payd](https://payd.money)'s core payment platform.
+- Focused on reliable APIs, transaction correctness, third-party integrations, and ownership from product decisions through production operations.
+- Open to backend and product engineering roles using **PHP/Laravel or Go**, remote work with EMEA and global teams, relocation opportunities, and B2B engineering engagements.
+
 <div align="center">
   <img alt="Laravel" src="https://img.shields.io/badge/Laravel-product%20systems-FF2D20?style=flat-square" />
   <img alt="Go" src="https://img.shields.io/badge/Go-production%20services-00ADD8?style=flat-square" />
@@ -37,12 +43,6 @@ I bring deep PHP/Laravel experience and production Go delivery on AWS. I work ac
   <img alt="Events" src="https://img.shields.io/badge/Events-ticketing%20and%20streaming-f78166?style=flat-square" />
   <img alt="Remote" src="https://img.shields.io/badge/Remote-Nairobi%20UTC%2B3-238636?style=flat-square" />
 </div>
-
-- Most recently completed a consultancy with [DPO by Network International](https://dpogroup.com/), delivering production Go components and AWS workflow orchestration for digital merchant onboarding.
-- Previously built financial and customer-operations systems for [Africa's Pocket](https://africaspocket.com), a regulated investment platform, through [Reduzer](https://reduzer.tech).
-- Recently led backend engineering for [Vabu Group](https://vabu.app), following ecosystem engineering work on products and applications around [Payd](https://payd.money)'s core payment platform.
-- Focused on reliable APIs, transaction correctness, third-party integrations, and ownership from product decisions through production operations.
-- Open to backend and product engineering roles using **PHP/Laravel or Go**, remote work with EMEA and global teams, relocation opportunities, and B2B engineering engagements.
 
 ## Selected Work
 
