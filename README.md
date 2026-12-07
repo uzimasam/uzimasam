@@ -2,9 +2,9 @@
 
 # Samuel Uzima
 
-**Backend-first product engineer building financial systems, payment infrastructure, multi-tenant SaaS, and event infrastructure.**
+**Backend-first product engineer building payment infrastructure, investment systems, merchant onboarding, and multi-tenant SaaS.**
 
-I work across product, backend, APIs, data, frontend, and infrastructure, turning complicated business workflows into reliable products that feel simple to use.
+I bring deep PHP/Laravel experience and production Go delivery on AWS. I work across product, backend, APIs, data, frontend, and infrastructure, turning complicated business workflows into reliable products that feel simple to use.
 
 [![Website](https://img.shields.io/badge/Website-uzima.space-111111?style=for-the-badge)](https://uzima.space)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Samuel%20Uzima-0A66C2?style=for-the-badge)](https://linkedin.com/in/uzima)
@@ -17,51 +17,56 @@ I work across product, backend, APIs, data, frontend, and infrastructure, turnin
 
 <table>
   <tr>
-    <td><strong>Product Engineer</strong><br />I turn unclear business and user problems into shipped product systems.</td>
-    <td><strong>Laravel Engineer</strong><br />I design backend architecture, APIs, data models, queues, integrations, and multi-tenant systems.</td>
+    <td><strong>Product Engineer</strong><br />I turn unclear business and user problems into shipped products, owning the path from requirements to production.</td>
+    <td><strong>PHP &amp; Go Engineer</strong><br />I build Laravel applications, Go services, REST APIs, integrations, and asynchronous workflows on AWS.</td>
   </tr>
   <tr>
-    <td><strong>Financial Systems Engineer</strong><br />I build transaction-sensitive workflows around explicit invariants, auditability, and reconciliation.</td>
-    <td><strong>Full-Stack Builder</strong><br />I work across Vue interfaces, Python services, databases, infrastructure, deployment, and production operations.</td>
+    <td><strong>Financial Systems Engineer</strong><br />I build investment, payment, and onboarding workflows around explicit business rules, auditability, and reconciliation.</td>
+    <td><strong>Full-Stack Builder</strong><br />I work across Vue and TypeScript interfaces, React, Python services, databases, infrastructure, and production operations.</td>
   </tr>
 </table>
 
 ## Now
 
-<p>
+<div align="center">
   <img alt="Laravel" src="https://img.shields.io/badge/Laravel-product%20systems-FF2D20?style=flat-square" />
+  <img alt="Go" src="https://img.shields.io/badge/Go-production%20services-00ADD8?style=flat-square" />
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-serverless%20workflows-FF9900?style=flat-square" />
   <img alt="Fintech" src="https://img.shields.io/badge/Fintech-investment%20and%20payments-1f6feb?style=flat-square" />
   <img alt="SaaS" src="https://img.shields.io/badge/SaaS-multi--tenant%20platforms-8957e5?style=flat-square" />
   <img alt="Events" src="https://img.shields.io/badge/Events-ticketing%20and%20streaming-f78166?style=flat-square" />
   <img alt="Remote" src="https://img.shields.io/badge/Remote-Nairobi%20UTC%2B3-238636?style=flat-square" />
-</p>
+</div>
 
-- Building and operating core systems for [Africa's Pocket](https://africaspocket.com), a regulated investment platform, through [Reduzer](https://reduzer.tech).
-- Working on transaction-safe financial workflows, integrations, migrations, reporting, and production reliability.
-- Recently led backend engineering for [Vabu Group](https://vabu.group) after progressing from [Payd](https://payd.money)'s payment services at GetPayd Technologies.
-- Open to remote Laravel/PHP product roles and B2B engineering engagements with EMEA and global teams.
+- Most recently completed a consultancy with [DPO by Network International](https://dpogroup.com/), delivering production Go components and AWS workflow orchestration for digital merchant onboarding.
+- Previously built financial and customer-operations systems for [Africa's Pocket](https://africaspocket.com), a regulated investment platform, through [Reduzer](https://reduzer.tech).
+- Recently led backend engineering for [Vabu Group](https://vabu.app), following ecosystem engineering work on products and applications around [Payd](https://payd.money)'s core payment platform.
+- Focused on reliable APIs, transaction correctness, third-party integrations, and ownership from product decisions through production operations.
+- Open to backend and product engineering roles using **PHP/Laravel or Go**, remote work with EMEA and global teams, relocation opportunities, and B2B engineering engagements.
 
 ## Selected Work
 
 | Work | What it represents |
 | --- | --- |
-| [Africa's Pocket](https://africaspocket.com) | Regulated investment infrastructure: Laravel rearchitecture, transaction-safe unit allocation, banking integrations, reconciliation, and production modernization. |
-| [Payd](https://payd.money) | Payment services and product tools spanning checkout, payment links, invoices, wallets, and multi-rail integrations. |
-| [Vabu Group](https://vabu.group) | Multi-tenant events and experience platform serving 2,000+ accounts across ticketing, commerce, streaming, and payments through one product API. |
+| [DPO by Network International](https://dpogroup.com/) | Production merchant onboarding: Go API handlers, validation of OCR-extracted documents against business rules, and screening integrations; AWS Step Functions orchestration across document processing, validation, screening, and risk scoring. |
+| [Africa's Pocket](https://africaspocket.com) | Regulated investment systems: transaction-safe unit allocation, reconciliation, KYC, customer-success tools, and goal transfers; modernized Laravel 10/Vue 2 to Laravel 13/Vue 3 with automated regression coverage. |
+| [Payd](https://payd.money) | Ideated and built products around the core Payd platform: payment links, booking pages, bulk disbursements, shops, and integrations that extended how customers could use its payment services. |
+| [Vabu](https://vabu.app) | Built end to end: a multi-tenant ticketing, commerce, streaming, and payments platform serving 2,000+ accounts. Includes Mux video integration and a Python/FastAPI service for short links and dynamic Open Graph images. |
 | Easy House Africa | Property-management and rental-operation workflows, led from product definition through release and production improvement. |
 | [RootWash](https://github.com/uzimasam/rootwash) | Public Laravel 12 reference system for role-based service operations, state machines, wallet accounting, reconciliation, queues, and testing. |
 | [E-commerce API](https://github.com/uzimasam/ecomm-api) | Public Laravel 12 REST API demonstrating authentication, RBAC, payments, callbacks, queues, caching, documentation, and Docker. |
-| [Healthify](https://github.com/uzimasam/healthify) | Go and React medical-supply system spanning agencies, hospitals, suppliers, inventory, and orders. |
+| [Healthify](https://github.com/uzimasam/healthify) | Public Go, PostgreSQL, and React/TypeScript medical-supply system spanning agencies, hospitals, suppliers, inventory, and orders. |
 
 ## Technical Range
 
 | Area | Tools and systems |
 | --- | --- |
+| Backend and APIs | PHP, Laravel, Go, Python/FastAPI, REST APIs, authentication, webhooks, third-party integrations |
+| Cloud and orchestration | AWS Lambda, Step Functions, SQS, serverless workflows, GCP, Cloudflare |
+| Data and asynchronous systems | PostgreSQL, MySQL, Redis, Laravel Horizon, queues, ACID transactions, concurrency, audit trails, reconciliation |
 | Product and frontend | Vue, TypeScript, Inertia.js, React, Tailwind CSS, dashboards, admin systems, product flows |
-| Backend and APIs | PHP/Laravel, Python/FastAPI, Go, REST APIs, authentication, webhooks, business logic, integrations |
-| Data and asynchronous systems | PostgreSQL, MySQL, Redis, queues, ACID transactions, concurrency, audit trails, reconciliation |
-| Delivery and operations | Docker, Docker Swarm, Nginx, GitHub Actions, GCP, Terraform, Cloudflare, Sentry |
-| Product domains | Regulated investment, payments, multi-tenant SaaS, ticketing, streaming, event commerce, operations software |
+| Testing and delivery | PHPUnit, Pest, Docker, Docker Swarm, Laravel Octane/Swoole, Nginx, GitHub Actions, Terraform, Sentry |
+| Product domains | Regulated investment, payments, merchant onboarding, KYC, multi-tenant SaaS, ticketing, streaming, operations software |
 
 ## Public Activity
 
@@ -82,6 +87,8 @@ I think in workflows, system state, and production outcomes, not isolated ticket
 Good software should make hard things feel usable. Payment providers, financial processing, queues, integrations, and infrastructure can be complicated internally; the product should still feel clear and dependable.
 
 For systems handling money, correctness is a product feature. I design around explicit invariants, recoverable failures, reconciliation, and visibility into what actually happened.
+
+I build systems that can explain themselves: where a balance came from, why a workflow made a decision, what failed, and how to recover safely.
 
 Outside software, I work in live sound. It reinforces the same instinct: absorb complexity behind the scenes so the audience experiences something seamless.
 
